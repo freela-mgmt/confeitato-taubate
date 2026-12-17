@@ -1,0 +1,3 @@
+https://lacremamalta.com/
+{'stage': 'Texto à esquerda, duas fotos recortadas flutuantes e troca de produto.', 'source': 'Galeria infinita de doces e café com sequências animadas', 'measurement': 'reference/{1366,390}dom.json + states quando acessíveis. Dimensões em CSS px. Capturas parciais por banners, loaders ou contexto WebGL. Velocidades originais desconhecidas.', 'adaptation': 'Abertura, três motivos de contato, rotas. Sem loja, preços, jogo ou 3D. Fotografias ilustrativas em cover.', 'slots': [2067396, 230325, 4110541], 'progress': 'entrada 1.1s, seleção manual por botão', 'catalog': 'B', 'applied': 'B'}
+Movimento reduzido e economia de dados mantêm a primeira imagem. Composição editável em research/confeitato-taubate/motion. 

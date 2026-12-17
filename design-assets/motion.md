@@ -1,0 +1,1 @@
+Emil · entrada única e curta para guiar a leitura. Texto à esquerda, duas fotos recortadas flutuantes e troca de produto. Controle de seleção imediato, transições de 220 ms, foco visível, sem captura de rolagem. Sem som.

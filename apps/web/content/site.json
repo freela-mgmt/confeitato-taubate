@@ -1,0 +1,27 @@
+{
+  "brand": "Confeitato",
+  "sub": "Confeitaria artesanal",
+  "title": "Um doce|de presente.",
+  "desc": "Brownies e cookies artesanais para presentear alguém ou guardar só para você.",
+  "cta": "Fazer uma encomenda",
+  "section": "Escolha seu doce",
+  "items": [
+    [
+      "Brownies",
+      "Para dar de presente ou dividir depois do almoço. Pergunte quais sabores estão disponíveis."
+    ],
+    [
+      "Cookies",
+      "Monte a sua seleção com as opções do dia. Consulte tamanhos e quantidades."
+    ],
+    [
+      "Lembranças",
+      "Envie a data e o número de convidados para conversar sobre as opções de presente."
+    ]
+  ],
+  "address": "Av. Cônego José Luís Pereira Ribeiro, 98 - Areão, Taubaté - SP, 12060-420",
+  "number": "5512992034829",
+  "name": "Confeitato",
+  "slug": "confeitato-taubate",
+  "mode": "B"
+}
